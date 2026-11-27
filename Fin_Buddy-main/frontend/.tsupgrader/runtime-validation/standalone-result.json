@@ -1,0 +1,140 @@
+{
+  "planHash": "f79e26ff0ad4e97106b40b1b06d0366a34588c212537fc9dc31dc87233d7e2d0",
+  "phase": "standalone",
+  "recordedAtUtc": "2026-11-27T04:45:10.5127214Z",
+  "retryCount": 0,
+  "resetBaseline": false,
+  "complete": true,
+  "result": {
+    "setupSucceeded": true,
+    "setupDurationMs": 17343,
+    "setupFailureOutput": null,
+    "assertions": [
+      {
+        "name": "frontend-builds",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "\r\n\u003E finbuddy-frontend@0.1.0 build\r\n\u003E vite build\r\n\r\n\u001B[36mvite v6.4.6 \u001B[32mbuilding for production...\u001B[36m\u001B[39m\r\ntransforming...\r\n\u001B[32m\u2713\u001B[39m 54 modules transformed.\r\nrendering chunks...\r\ncomputing gzip size...\r\n\u001B[2mdist/\u001B[22m\u001B[32mindex.html                 \u001B[39m\u001B[1m\u001B[2m  0.42 kB\u001B[22m\u001B[1m\u001B[22m\u001B[2m \u2502 gzip:  0.29 kB\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[35massets/index-C990Dwat.css  \u001B[39m\u001B[1m\u001B[2m  4.86 kB\u001B[22m\u001B[1m\u001B[22m\u001B[2m \u2502 gzip:  1.54 kB\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[36massets/index-BQsfZ8F2.js   \u001B[39m\u001B[1m\u001B[2m235.33 kB\u001B[22m\u001B[1m\u001B[22m\u001B[2m \u2502 gzip: 74.73 kB\u001B[22m\r\n\u001B[32m\u2713 built in 1.54s\u001B[39m\r\n",
+        "durationMs": 6824
+      },
+      {
+        "name": "tests-pass",
+        "kind": "process",
+        "verificationMethod": "test-results",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "\r\n\u003E finbuddy-frontend@0.1.0 test\r\n\u003E vitest run\r\n\r\n\r\n\u001B[1m\u001B[7m\u001B[36m RUN \u001B[39m\u001B[27m\u001B[22m \u001B[36mv2.1.9 \u001B[39m\u001B[90mC:/Users/HP/Downloads/Fin_Buddy-main/Fin_Buddy-main/frontend\u001B[39m\r\n\r\n \u001B[32m\u2713\u001B[39m src/api.test.js \u001B[2m(\u001B[22m\u001B[2m2 tests\u001B[22m\u001B[2m)\u001B[22m\u001B[90m 26\u001B[2mms\u001B[22m\u001B[39m\r\n\r\n\u001B[2m Test Files \u001B[22m \u001B[1m\u001B[32m1 passed\u001B[39m\u001B[22m\u001B[90m (1)\u001B[39m\r\n\u001B[2m      Tests \u001B[22m \u001B[1m\u001B[32m2 passed\u001B[39m\u001B[22m\u001B[90m (2)\u001B[39m\r\n\u001B[2m   Start at \u001B[22m 10:14:48\r\n\u001B[2m   Duration \u001B[22m 7.92s\u001B[2m (transform 39ms, setup 0ms, collect 39ms, tests 26ms, environment 0ms, prepare 120ms)\u001B[22m\r\n\r\n",
+        "durationMs": 13767,
+        "testResults": {
+          "testFramework": "vitest",
+          "runnerDetectedFrom": "package_json",
+          "testsTotal": 2,
+          "testsPassed": 2,
+          "testsFailed": 0,
+          "testsSkipped": 0,
+          "parseFailed": false
+        }
+      },
+      {
+        "name": "backend-ready-with-database",
+        "kind": "http-probe",
+        "verificationMethod": "http-status",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": null,
+        "outputSample": "HTTP 200\n{\u0022ready\u0022:true,\u0022checks\u0022:{\u0022database\u0022:\u0022ok\u0022,\u0022neo4j\u0022:\u0022not_configured\u0022,\u0022redis\u0022:\u0022not_configured\u0022,\u0022gemini\u0022:\u0022not_configured\u0022}}\n--- server output ---\nINFO:     Started server process [26084]\r\nINFO:     Waiting for application startup.\r\n2026-11-27 10:15:00,469 INFO finbuddy: Starting FinBuddy API in development mode\r\n2026-11-27 10:15:00,469 INFO finbuddy: Database: SQLite (dev)\r\n2026-11-27 10:15:00,469 INFO finbuddy: Optional services \uFFFD Gemini: False | Neo4j: False | Redis: False\r\n2026-11-27 10:15:00,500 INFO finbuddy: Startup complete\r\nINFO:     Application startup complete.\r\nINFO:     Uvicorn running on http://127.0.0.1:8001 (Press CTRL\u002BC to quit)\r\nINFO:     127.0.0.1:59296 - \u0022GET /api/ready HTTP/1.1\u0022 200 OK\r\n",
+        "durationMs": 4217
+      },
+      {
+        "name": "frontend-serves-home",
+        "kind": "http-probe",
+        "verificationMethod": "http-status",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": null,
+        "outputSample": "HTTP 200\n\u003C!doctype html\u003E\n\u003Chtml lang=\u0022en\u0022\u003E\n  \u003Chead\u003E\n    \u003Cscript type=\u0022module\u0022\u003Eimport { injectIntoGlobalHook } from \u0022/@react-refresh\u0022;\ninjectIntoGlobalHook(window);\nwindow.$RefreshReg$ = () =\u003E {};\nwindow.$RefreshSig$ = () =\u003E (type) =\u003E type;\u003C/script\u003E\n\n    \u003Cscript type=\u0022module\u0022 src=\u0022/@vite/client\u0022\u003E\u003C/script\u003E\n\n    \u003Cmeta charset=\u0022UTF-8\u0022 /\u003E\n    \u003Cmeta name=\u0022viewport\u0022 content=\u0022width=device-width, initial-scale=1.0\u0022 /\u003E\n    \u003Ctitle\u003EFinBuddy \u2014 Your Financial Friend\u003C/title\u003E\n  \u003C/head\u003E\n  \u003Cbody\u003E\n    \u003Cdiv id=\u0022root\u0022\u003E\u003C/div\u003E\n    \u003Cscript type=\u0022module\u0022 src=\u0022/src/main.jsx\u0022\u003E\u003C/script\u003E\n  \u003C/body\u003E\n\u003C/html\u003E\n\n--- server output ---\n\r\n\u003E finbuddy-frontend@0.1.0 dev\r\n\u003E vite --host 127.0.0.1\r\n\r\n\r\n  \u001B[32m\u001B[1mVITE\u001B[22m v6.4.6\u001B[39m  \u001B[2mready in \u001B[0m\u001B[1m4753\u001B[22m\u001B[2m\u001B[0m ms\u001B[22m\r\n\r\n  \u001B[32m\u279C\u001B[39m  \u001B[1mLocal\u001B[22m:   \u001B[36mhttp://127.0.0.1:\u001B[1m5173\u001B[22m/\u001B[39m\r\n",
+        "durationMs": 9454
+      }
+    ],
+    "executions": [
+      {
+        "source": "setup[0]",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.CMD",
+        "args": [
+          "ci"
+        ],
+        "cwd": "C:\\Users\\HP\\Downloads\\Fin_Buddy-main\\Fin_Buddy-main\\frontend",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32"
+      },
+      {
+        "source": "frontend-builds",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.CMD",
+        "args": [
+          "run",
+          "build"
+        ],
+        "cwd": "C:\\Users\\HP\\Downloads\\Fin_Buddy-main\\Fin_Buddy-main\\frontend",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32"
+      },
+      {
+        "source": "tests-pass",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.CMD",
+        "args": [
+          "test"
+        ],
+        "cwd": "C:\\Users\\HP\\Downloads\\Fin_Buddy-main\\Fin_Buddy-main\\frontend",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32"
+      },
+      {
+        "source": "backend-ready-with-database",
+        "resolvedExecutable": "C:\\Users\\HP\\Downloads\\Fin_Buddy-main\\Fin_Buddy-main\\backend\\.venv\\Scripts\\python.exe",
+        "args": [
+          "-m",
+          "uvicorn",
+          "app.main:app",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "8001"
+        ],
+        "cwd": "C:\\Users\\HP\\Downloads\\Fin_Buddy-main\\Fin_Buddy-main\\backend",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32"
+      },
+      {
+        "source": "frontend-serves-home",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.CMD",
+        "args": [
+          "run",
+          "dev",
+          "--",
+          "--host",
+          "127.0.0.1"
+        ],
+        "cwd": "C:\\Users\\HP\\Downloads\\Fin_Buddy-main\\Fin_Buddy-main\\frontend",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32"
+      }
+    ]
+  }
+}
